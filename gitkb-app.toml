@@ -1,0 +1,15 @@
+generation = 2
+
+[app]
+id = "notes"
+publisher_id = "gitkb"
+name = "Notes Demo"
+description = "A tiny notes app for the marketplace demo."
+version = "0.1.0"
+gitkb_min_version = "0.4.0"
+
+[guest]
+kind = "browser"
+theme = "gitkb"
+entry = "index.html"
+assets = [ { path = "index.html", sha256 = "d27750b1fad66126d750ae109cbf6a457fa4bb961b919ca5a80e5b12106d7b50" } ]
