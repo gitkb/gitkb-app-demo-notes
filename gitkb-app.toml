@@ -1,7 +1,7 @@
 generation = 2
 
 [app]
-id = "notes"
+id = "gitkb-notes"
 publisher_id = "gitkb"
 name = "Notes Demo"
 description = "A tiny notes app for the marketplace demo."
